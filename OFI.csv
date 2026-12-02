@@ -39,6 +39,7 @@ Carglumic acid,/apptracker/s/application-public/a102P000008pu8I,Hyperammonaemia 
 Carglumic acid,/apptracker/s/application-public/a102P000008pubu,"Hyperammonaemia resulting from isovaleric, methylmalonic and propionic organic acidaemias",,,,Alimentary Tract and Metabolism
 Ciclosporin eye preparation,/apptracker/s/application-public/a102P000008pu7u,"Severe keratoconjunctivitis sicca, severe atopic keratoconjunctivitis and severe vernal keratoconjunctivitis",,,,Sensory Organs
 Cinacalcet,/apptracker/s/application-public/a102P000008pu8a,"Calciphylaxis, widening access - remove serum calcium level requirement and remove requirement to try other treatments",,,,Hormone Preparations - Systemic Excluding Contraceptive Hormones
+Clesrovimab,/apptracker/s/application-public/a10OZ000008ii8n,Prevention of respiratory syncytial virus (RSV) lower respiratory tract disease in newborns and infants,,,,
 Crovalimab,/apptracker/s/application-public/a10OZ000004CDaH,Paroxysmal nocturnal haemoglobinuria (PNH),,,,
 Daratumumab,/apptracker/s/application-public/a10OZ0000001LOz,2L SC + 4L IV - Multiple Myeloma relapsed or refractory,,,,
 "Daratumumab (in combination with bortezomib, cyclophosphamide and dexamethasone)",/apptracker/s/application-public/a102P00000BD1Sr,"AL amyloidosis, first-line",,,,Oncology Agents and Immunosuppressants
@@ -94,6 +95,7 @@ Mepolizumab,/apptracker/s/application-public/a102P00000AYn1O,"Eosinophilic asthm
 Mepolizumab,/apptracker/s/application-public/a102P00000AnQL4,"Eosinophilic asthma, remove requirement for Asthma Control Test (ACT)",,,,Oncology Agents and Immunosuppressants
 Mepolizumab,/apptracker/s/application-public/a10OZ000001Mo8r,"Chronic rhinosinusitis with nasal polyps (CRSwNP), after one nasal polyp surgery unless surgery is contraindicated",,,,Respiratory System and Allergies
 Migalastat,/apptracker/s/application-public/a102P000008pu0n,Fabry disease,,,,Alimentary Tract and Metabolism
+Momelotinib,/apptracker/s/application-public/a10OZ000003OMIb,"Primary myelofibrosis (MF), post-polycythaemia vera MF or post-essential thrombocythaemia MF, intermediate or high-risk, with moderate to severe anaemia, 2L (JAKi experienced)",,,,
 Multivitamin with trace elements,/apptracker/s/application-public/a102P000008puae,"Bariatric surgery, prevention of micronutrient deficiencies",,,,Alimentary Tract and Metabolism
 Nab-paclitaxel,/apptracker/s/application-public/a102P000008ptow,Metastatic breast cancer,,,,Oncology Agents and Immunosuppressants
 Nab-paclitaxel,/apptracker/s/application-public/a102P000008pu1I,"Pancreatic cancer, metastatic, 1st line",,,,Oncology Agents and Immunosuppressants
@@ -125,6 +127,9 @@ Prucalopride succinate,/apptracker/s/application-public/a102P000008ptz8,Chronic 
 RSVPreF3 Vaccine,/apptracker/s/application-public/a10OZ000000aMGX,Prevention of lower respiratory tract disease (LRTD) caused by respiratory syncytial virus RSV-A and RSV-B subtypes in adults 60 years of age and older,,,,
 RSVPreF3 Vaccine,/apptracker/s/application-public/a10OZ000009k7m5,Prevention of lower respiratory tract disease (LRTD) caused by respiratory syncytial virus RSV-A and RSV-B subtypes in high-risk adults aged 60 to 74 years with eligible comorbidities and all adults 75 years of age and older,,,,National Immunisation Schedule
 Raltitrexed,/apptracker/s/application-public/a102P000008pua2,"Colorectal cancer, intolerant or contraindicated to fluoropyrimidine due to cardiac toxicity",,,,Oncology Agents and Immunosuppressants
+Recombinant respiratory syncytial virus pre-fusion F protein (RSVpreF),/apptracker/s/application-public/a10OZ000008zxwE,For the prevention of RSV-associated lower respiratory tract illness in infants by active immunisation of pregnant individuals,,,,
+Recombinant respiratory syncytial virus pre-fusion F protein (RSVpreF),/apptracker/s/application-public/a10OZ00000909HR,For the prevention of RSV-associated lower respiratory tract illness in adults 60 years of age and older,,,,
+Recombinant respiratory syncytial virus pre-fusion F protein (RSVpreF).,/apptracker/s/application-public/a10OZ00000BByov,For the prevention of RSV-associated lower respiratory tract illness in high-risk adults aged 60 to 74 years with eligible comorbidities and all adults 75 years of age and older,,,,
 Ring pessary,/apptracker/s/application-public/a102P00000Au6xl,"Treatment for pelvic prolapse, vaginal or rectal in women",,,,Genito-Urinary System
 Ripretinib,/apptracker/s/application-public/a102P00000BNzPa,For people with advanced metastatic or unresectable GIST who have experienced disease progression following treatment with imatinib and sunitinib,,,,Oncology Agents and Immunosuppressants
 Risankizumab,/apptracker/s/application-public/a102P000008puXW,"Chronic plaque psoriasis, 1st line biologic",,,,Dermatologicals
