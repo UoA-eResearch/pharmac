@@ -46,6 +46,7 @@ Daratumumab,/apptracker/s/application-public/a10OZ0000001LOz,2L SC + 4L IV - Mul
 Daratumumab IV (with bortezomib and dexamethasone),/apptracker/s/application-public/a102P000008ptxu,"Multiple myeloma, relapsed or refractory, 2nd line",,,,Oncology Agents and Immunosuppressants
 Daratumumab subcutaneous,/apptracker/s/application-public/a102P00000BD0yw,"Multiple myeloma, received one prior line of myeloma therapy (1PL).",,,,Oncology Agents and Immunosuppressants
 Darolutamide,/apptracker/s/application-public/a102P00000BSUIe,"Prostate cancer, high risk,  non-metastatic, castration-resistant (nmCRPC)",,,,
+Denosumab,/apptracker/s/application-public/a10OZ00000DY0Fp,Hypercalcaemia of malignancy who are refractory to treatment with bisphosphonates,,,,Musculoskeletal System
 Desmopressin Acetate DDAVP,/apptracker/s/application-public/a102P00000BRdUc,"To increase the FVIII concentration in people with Haemophilia A, von Willebrand disease or inherited platelet disorders.",,,,
 "Diphtheria, tetanus and pertussis vaccine",/apptracker/s/application-public/a10OZ00000BMksH,Pertussis protection - widened access for parents and primary caregivers of infants admitted to neonatal intensive care unit or specialist baby care units,,,,National Immunisation Schedule
 Dostarlimab,/apptracker/s/application-public/a10OZ000000e2xZ,"Endometrial cancer, advanced or recurrent, with deficient mismatch repair (dMMR) status, first line",,,,Oncology Agents and Immunosuppressants
@@ -113,15 +114,19 @@ Pembrolizumab,/apptracker/s/application-public/a102P00000BYrky,"Breast cancer, t
 Pembrolizumab,/apptracker/s/application-public/a102P00000BYyXy,1st line systemic treatment for recurrent locally advanced (not amendable to definitive treatment) or metastatic merkel cell carcinoma,,,,
 Pembrolizumab,/apptracker/s/application-public/a102P00000BajR0,Biliary tract cancer,,,,Oncology Agents and Immunosuppressants
 Pembrolizumab,/apptracker/s/application-public/a10OZ00000010ij,"First line persistent, recurrent or metastatic cervical cancer in addition to chemotherapy, for patients with a PD-L1 combined positive score of 1 or more.",,,,Oncology Agents and Immunosuppressants
+Pembrolizumab,/apptracker/s/application-public/a10OZ000005FVmz,Advanced or recurrent endometrial cancer,,,,Oncology Agents and Immunosuppressants
 Pembrolizumab or Nivolumab,/apptracker/s/application-public/a10OZ000008JQS1,"Pembrolizumab or nivolumab -oesophageal or gastroesophageal junction cancer (including squamous cell carcinoma and adenocarcinoma) or gastric cancer, advanced or metastatic, first line",,,,
 Perampanel,/apptracker/s/application-public/a102P00000AlVHF,Focal epilepsy,,,,Nervous System
 Perampanel,/apptracker/s/application-public/a102P00000AlVIh,Generalised epilepsy,,,,Nervous System
 Pertussis-containing vaccine,/apptracker/s/application-public/a10OZ000003t4vh,Additional dose of pertussis-containing vaccine in the second year of life: Widening access ,,,,National Immunisation Schedule
 Pertuzumab (IV form),/apptracker/s/application-public/a102P000008ptqk,"Breast cancer, HER2-positive, locally advanced, inflammatory or early-stage, neoadjuvant treatment",,,,Oncology Agents and Immunosuppressants
+Pertuzumab and trastuzumab,/apptracker/s/application-public/a10OZ000009aHgK,"Metastatic HER2 positive breast cancer, widening access to ECOG 2-3",,,,Oncology Agents and Immunosuppressants
 "Pertuzumab and trastuzumab (SC, as PHESGO)",/apptracker/s/application-public/a102P00000BSgcX,"Breast cancer, HER2-positive, locally advanced, inflammatory or early-stage, neoadjuvant treatment",,,,Oncology Agents and Immunosuppressants
 Phlexy-Vits,/apptracker/s/application-public/a102P00000ATdvF,"Intractable epilepsy, pyruvate dehydrogenase, glucose transporter Type 1 deficiency, people with other inborn errors of metabolism, requiring a ketogenic diet or taking a protein supplement without micronutrients",,,,Special Foods
 "Polatuzumab vedotin (with rituximab, cyclophosphamide, doxorubicin, and prednisone)",/apptracker/s/application-public/a10OZ000001oeJR,"Diffuse large B-cell lymphoma (DLBCL), 1st line, International Prognostic Index (IPI) 2-5",,,,Oncology Agents and Immunosuppressants
 "Polatuzumab vedotin (with rituximab, cyclophosphamide, doxorubicin, and prednisone)",/apptracker/s/application-public/a10OZ000007g74H,"Diffuse large B-cell lymphoma (DLBCL), 1st line, International Prognostic Index (IPI) 3-5",,,,Oncology Agents and Immunosuppressants
+Potassium citrate,/apptracker/s/application-public/a10OZ00000CPexp,Widening access for recurrent kidney stones (other stone types and amending criteria),,,,
+Potassium citrate liquid,/apptracker/s/application-public/a10OZ000000wiNF,"Hypercalciuria, secondary to therapeutic ketogenic diet for epilepsy",,,,Genito-Urinary System
 Prednisolone oral liquid,/apptracker/s/application-public/a102P000008ptqh,Removal of restrictions,,,,Hormone Preparations - Systemic Excluding Contraceptive Hormones
 Prucalopride succinate,/apptracker/s/application-public/a102P000008ptz8,Chronic slow transit constipation,,,,Alimentary Tract and Metabolism
 RSVPreF3 Vaccine,/apptracker/s/application-public/a10OZ000000aMGX,Prevention of lower respiratory tract disease (LRTD) caused by respiratory syncytial virus RSV-A and RSV-B subtypes in adults 60 years of age and older,,,,
