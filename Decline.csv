@@ -10,6 +10,7 @@ Atezolizumab,/apptracker/s/application-public/a102P00000BaPb0,"Non-Small Cell Lu
 Atezolizumab (with chemotherapy),/apptracker/s/application-public/a102P00000ANEYB,"Triple-negative breast cancer (TNBC), advanced or metastatic, PDL1 expression over 1%",,,,Oncology Agents and Immunosuppressants
 Azelastine hydrochloride with fluticasone propionate,/apptracker/s/application-public/a10OZ000003Nbd3,Adenoid hypertrophy,,,,Respiratory System and Allergies
 Bee and wasp venom allergy treatment,/apptracker/s/application-public/a102P000008puiG,Removal of Special Authority,,,,Respiratory System and Allergies
+Benzoyl peroxide topical preparation 2.5% to 5%,/apptracker/s/application-public/a102P000008puCG,Acne vulgaris,,,,Dermatologicals
 Bevacizumab,/apptracker/s/application-public/a102P000008ptpo,"Metastatic colorectal cancer, neoadjuvant treatment for metastatic disease confined to the liver",,,,Oncology Agents and Immunosuppressants
 Bevacizumab,/apptracker/s/application-public/a102P000008ptvh,"Glioblastoma multiforme, relapsed or recurrent",,,,Oncology Agents and Immunosuppressants
 Bevacizumab with lomustine,/apptracker/s/application-public/a102P000008puCg,"High-grade glioma, relapsed or recurrent",,,,Oncology Agents and Immunosuppressants
@@ -33,6 +34,7 @@ Dostarlimab,/apptracker/s/application-public/a10OZ000002WKP3,"Endometrial cancer
 Dostarlimab,/apptracker/s/application-public/a10OZ000002WKQf,"Endometrial cancer, treatment of advanced or recurrent, irrespective of dMMR status, second line",,,,Oncology Agents and Immunosuppressants
 Dupilumab,/apptracker/s/application-public/a102P00000BMJQf,"Moderate to severe atopic dermatitis, following 2nd line treatment(s)",,,,Dermatologicals
 Dupilumab,/apptracker/s/application-public/a102P00000BMh6q,"Chronic rhinosinusitis with nasal polyps (CRSwNP), maintenance treatment of uncontrolled disease",,,,Respiratory System and Allergies
+Eribulin,/apptracker/s/application-public/a102P00000BVRxj,Advanced liposarcoma (following chemotherapy),,,,Oncology Agents and Immunosuppressants
 Everolimus,/apptracker/s/application-public/a102P000008pu1O,"Breast cancer, advanced, hormone receptor positive, HER-2 negative",,,,Oncology Agents and Immunosuppressants
 Ferric Carboxymaltose,/apptracker/s/application-public/a10OZ000001SFLJ,"Hereditary Haemorrhagic Telangiectasia (HHT), serum ferritin 50 mcg/L or less or transferrin saturation is 20% or less, widening access",,,,Blood and Blood Forming Organs
 Ferric carboxymaltose,/apptracker/s/application-public/a10OZ000003lVzX,"heart failure, without anaemia, with low serum ferritin",,,,
@@ -46,6 +48,7 @@ Ibrutinib,/apptracker/s/application-public/a102P000008pu1K,"Chronic lymphocytic 
 Ibrutinib,/apptracker/s/application-public/a102P00000BEpYC,"Waldenström macroglobulinaemia, first line",,,,Oncology Agents and Immunosuppressants
 Ibrutinib,/apptracker/s/application-public/a102P00000BQ7KI,"Waldenström macroglobulinaemia, relapsed/refractory",,,,Oncology Agents and Immunosuppressants
 Ichthammol powder,/apptracker/s/application-public/a102P000008pttA,Dermatology,,,,Dermatologicals
+Idursulfase,/apptracker/s/application-public/a102P000008puWU,Hunter syndrome - patients with mucopolysaccharidosis II (MPS II),,,,Alimentary Tract and Metabolism
 "Inactivated quadrivalent influenza vaccine, split virion (high dose)",/apptracker/s/application-public/a102P00000BUk3C,"Given the indication will be for 60 plus, it is proposed to replace SD on the Schedule, for people aged 60 plus who meet the criteria",,,,
 Insulin pump (including consumables),/apptracker/s/application-public/a102P000008puM6,Diabetes during pregnancy,,,,Alimentary Tract and Metabolism
 Ipilimumab in combination with nivolumab,/apptracker/s/application-public/a10OZ000000FBET,"metastatic kidney cancer with a clear cell component, with poor, intermediate and favourable  IMDC risk prognoses, first-line therapy,",,,,Oncology Agents and Immunosuppressants
@@ -62,6 +65,11 @@ Liraglutide,/apptracker/s/application-public/a102P00000BZ6Xf,"PCOS, weight loss 
 Macitentan,/apptracker/s/application-public/a102P000008puIy,Pulmonary arterial hypertension,,,,Cardiovascular System
 Macrogol (electrolyte-free),/apptracker/s/application-public/a102P000008puDm,Paediatric constipation,,,,Alimentary Tract and Metabolism
 Maltodextrin with xanthan gum and potato starch - Altrix - Community Listing,/apptracker/s/application-public/a102P000008puZq,Dysphagia,,,,Special Foods
+"Meningococcal (groups A, C, Y and W-135) conjugate vaccine",/apptracker/s/application-public/a102P000008ptxX,Children 1 year of age,,,,National Immunisation Schedule
+"Meningococcal (groups A, C, Y and W-135) conjugate vaccine",/apptracker/s/application-public/a102P000008ptzk,Adolescents at 14 years of age,,,,National Immunisation Schedule
+"Meningococcal (groups A, C, Y and W-135) conjugate vaccine",/apptracker/s/application-public/a102P000008pu50,"Young people aged 5 to 21 years, ongoing vaccination at 14 years of age",,,,National Immunisation Schedule
+"Meningococcal (groups A, C, Y and W-135) conjugate vaccine",/apptracker/s/application-public/a102P000008pu9d,Children aged 1 to 4 years,,,,National Immunisation Schedule
+"Meningococcal (groups A, C, Y and W-135) conjugate vaccine",/apptracker/s/application-public/a102P000008puDK,"Young people aged 13 to 21 years, ongoing vaccination at 14 years of age",,,,National Immunisation Schedule
 Methoxyflurane,/apptracker/s/application-public/a102P000008puQf,Pain relief,,,,Nervous System
 Methylphenidate long-acting,/apptracker/s/application-public/a10OZ000001Zasr,Widening access - first line treatment option for Attention Deficit and Hyperactivity Disorder (ADHD),,,,
 Metronidazole,/apptracker/s/application-public/a102P000008puDF,Fungating wounds,,,,Dermatologicals
@@ -80,6 +88,7 @@ Nivolumab Ipilimumab,/apptracker/s/application-public/a10OZ000002ERaH,"Mesotheli
 Nivolumab Ipilimumab,/apptracker/s/application-public/a10OZ000004Qm6j,"Mesothelioma, unresectable, malignant (sarcomatoid or biphasic subtypes)",,,,Oncology Agents and Immunosuppressants
 Olaparib,/apptracker/s/application-public/a10OZ000002C9Kv,"breast cancer, metastatic, germline PALB2 pathogenic variant HER2-negative",,,,
 PDE5 inhibitors,/apptracker/s/application-public/a10OZ000000AjBx,"Erectile dysfunction, following prostate cancer treatment",,,,Cardiovascular System
+Palopegteriparatide,/apptracker/s/application-public/a10OZ00000ARszR,"Hypoparathyroidism, following conventional therapy.",,,,
 Pegylated liposomal doxorubicin,/apptracker/s/application-public/a102P000008ptxY,Advanced epithelial ovarian cancer (3rd-line treatment) - platinum resistant,,,,Oncology Agents and Immunosuppressants
 Pegylated liposomal doxorubicin,/apptracker/s/application-public/a102P000008ptxf,"Ovarian cancer, advanced, epithelial, platinum sensitive/ partially sensitive/ intolerant, third line",,,,Oncology Agents and Immunosuppressants
 Pembrolizumab,/apptracker/s/application-public/a102P00000BNzRH,"Esophagus or gastroesophageal junction cancer, PD-L1 CPS≥10, locally advanced unresectable or metastatic, 1st line",,,,Oncology Agents and Immunosuppressants
@@ -112,9 +121,11 @@ Selpercatinib,/apptracker/s/application-public/a10OZ000004Aprm,"Advanced or meta
 Sofosbuvir,/apptracker/s/application-public/a10OZ0000001Quv,"Hepatitis C, second-line treatment in combination with glecaprevir and pibrentasvir after prior direct-acting antiviral treatment",,,,
 "Sunitinib, pazopanib",/apptracker/s/application-public/a102P00000AUfIW,"Renal cell carcinoma (RCC), advanced or metastatic, 2nd line after prior TKI treatment",,,,Oncology Agents and Immunosuppressants
 Synthamin 17 (amino acid) (without electrolytes),/apptracker/s/application-public/a10OZ000007O5ll,Prevention of acute kidney injury after cardiac surgery with cardiopulmonary bypass,,,,
+"TYR Cooler, tyrosine and phenylalanine free protein substitute",/apptracker/s/application-public/a102P000008ptyt,Tyrosinaemia,,,,Special Foods
 Tocilizumab,/apptracker/s/application-public/a102P000008pubH,AA amyloidosis,,,,Oncology Agents and Immunosuppressants
 "Topical non-steroidal anti-inflammatory drugs (NSAIDs) - Diclofenac, Ibuprofen, Ketoprofen, Piroxicam",/apptracker/s/application-public/a102P000008puNS,Osteoarthritis,,,,Musculoskeletal System
 Trastuzumab,/apptracker/s/application-public/a102P000008ptzX,Breast cancer-treatment beyond disease progression,,,,Oncology Agents and Immunosuppressants
+Ustekinumab,/apptracker/s/application-public/a10OZ00000A0vgT,"Psoriatic arthritis, 1L biologic",,,,Musculoskeletal System
 Valganciclovir oral solution,/apptracker/s/application-public/a10OZ0000000xJR,Cytomegalovirus,,,,Infections - Agents for Systemic Use
 Zanubrutinib,/apptracker/s/application-public/a102P00000BaLcj,"Waldenström macroglobulinaemia, relapsed or refractory",,,,Oncology Agents and Immunosuppressants
 Zanubrutinib,/apptracker/s/application-public/a102P00000BaZ6c,"Waldenström macroglobulinaemia, first-line treatment for patients unsuitable or unable to receive chemoimmunotherapy",,,,Oncology Agents and Immunosuppressants
